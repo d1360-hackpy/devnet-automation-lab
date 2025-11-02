@@ -1,0 +1,41 @@
+[
+    {
+        "Device": "Catalyst8000v",
+        "Hostname": "cat8000v",
+        "Version": "17.12",
+        "Interfaces": [
+            {
+                "name": "GigabitEthernet1",
+                "ip": "10.10.20.48"
+            },
+            {
+                "name": "Loopback0",
+                "ip": "10.0.0.1"
+            },
+            {
+                "name": "Loopback10",
+                "ip": ""
+            },
+            {
+                "name": "Loopback109",
+                "ip": "10.255.255.9"
+            },
+            {
+                "name": "VirtualPortGroup0",
+                "ip": "192.168.1.1"
+            }
+        ]
+    },
+    {
+        "Device": "IOSXRv9K",
+        "Hostname": "Error",
+        "Version": "Error",
+        "Interfaces": []
+    },
+    {
+        "Device": "Nexus9K",
+        "Hostname": "Error",
+        "Version": "Error",
+        "Interfaces": []
+    }
+]
